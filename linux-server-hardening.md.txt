@@ -1,0 +1,69 @@
+# 🔐 Linux Server Hardening & Security Configuration
+
+## 📌 Objective
+To improve the security of a Linux server by applying industry-standard hardening techniques.
+
+---
+
+## ⚙️ Environment
+- Cloud Platform: Microsoft Azure
+- OS: Ubuntu  24.04.4 LTS 
+- VM Size: B2s
+
+---
+
+## 🔧 Steps Performed
+
+### 1. System Update
+Updated all system packages to patch known vulnerabilities.
+
+### 2. User Management
+- Created a new user (`secadmin`)
+- Granted administrative privileges
+- Avoided using root for daily operations
+
+### 3. SSH Hardening
+- Disabled root login via SSH
+- Restarted SSH service to apply changes
+
+### 4. Firewall Configuration
+- Enabled UFW (Uncomplicated Firewall)
+- Allowed SSH access only
+- Verified firewall status
+
+### 5. Intrusion Prevention
+- Installed and configured Fail2Ban
+- Enabled automatic blocking of brute-force attacks
+
+---
+
+## 🛡️ Security Improvements
+- Reduced attack surface
+- Prevented unauthorized root access
+- Added brute-force protection
+- Enforced controlled access via firewall
+
+---
+
+## 📸 Evidence
+(Screenshots of configuration and outputs)
+
+---
+
+## 📚 Tools Used
+- UFW
+- Fail2Ban
+- SSH
+- Ubuntu Linux
+
+---
+
+## ✅ Outcome
+The server is now hardened against common threats such as unauthorized access and brute-force attacks.
+
+---
+
+## 🚀 Future Improvements
+- Implement SSH key-only authentication
+- Set up log monitoring
+- Configure intrusion detection systems
